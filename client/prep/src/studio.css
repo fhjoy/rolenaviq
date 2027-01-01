@@ -265,3 +265,28 @@ textarea:focus { border-color: #74b390; outline: 2px solid #8fd6ad6b; outline-of
   .interview-card, .question, .confidence-options label, .task { transition: none; }
   .interview-card:hover { transform: none; }
 }
+
+
+/* Shared legal information links at the end of Interview Prep. */
+.legal-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin: 2rem auto 0;
+  padding: 1.25rem 1rem 2rem;
+  border-top: 1px solid #dbe8db;
+  color: #64736d;
+  font-size: .78rem;
+}
+.legal-footer a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color .2s ease;
+}
+.legal-footer a:hover,
+.legal-footer a:focus-visible {
+  color: #236d57;
+}
