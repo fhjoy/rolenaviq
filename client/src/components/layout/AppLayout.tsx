@@ -14,6 +14,7 @@ import { Link, NavLink, Outlet, useLocation } from "react-router";
 import "@/workspace.css";
 
 import { Brand } from "@/components/brand/Brand";
+import { LegalLinks } from "@/components/common/LegalLinks";
 import { SkipLink } from "@/components/common/SkipLink";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
@@ -101,6 +102,9 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
           Settings
         </NavLink>
         <LogoutButton />
+        <div className="px-3 pb-2 pt-3">
+          <LegalLinks className="gap-x-3" />
+        </div>
       </div>
     </div>
   );

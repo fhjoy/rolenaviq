@@ -4,6 +4,7 @@ import { Route, Routes } from "react-router";
 import { AppLayout } from "@/components/layout/AppLayout";
 import { ProtectedRoute } from "@/features/auth/ProtectedRoute";
 import { LandingPage } from "@/pages/LandingPage";
+import { DatenschutzPage, ImpressumPage } from "@/pages/LegalPages";
 
 const ApplicationsPage = lazy(() =>
   import("@/pages/ApplicationsPage").then((module) => ({
@@ -100,6 +101,8 @@ function App() {
       <Route path="/" element={<LandingPage />} />
       <Route path="/login" element={publicLazyRoute(<LoginPage />)} />
       <Route path="/register" element={publicLazyRoute(<RegisterPage />)} />
+      <Route path="/impressum" element={publicLazyRoute(<ImpressumPage />)} />
+      <Route path="/datenschutz" element={publicLazyRoute(<DatenschutzPage />)} />
 
       {/* Protected */}
       <Route element={<ProtectedRoute />}>

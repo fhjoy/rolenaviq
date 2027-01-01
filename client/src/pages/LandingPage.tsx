@@ -19,6 +19,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "react-router";
 
 import { Brand } from "@/components/brand/Brand";
+import { LegalLinks } from "@/components/common/LegalLinks";
 import { Button } from "@/components/ui/button";
 import { DEMO_EMAIL, DEMO_PASSWORD } from "@/config/demo";
 import { warmUpApi } from "@/services/api";
@@ -1414,6 +1415,9 @@ export function LandingPage() {
           <div className="mt-10 flex flex-col gap-3 border-t pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
             <p>Built by Faisal Hossain · Full-stack portfolio project</p>
             <p>RoleNaviq · Navigate your job search</p>
+          </div>
+          <div className="mt-6 border-t pt-5">
+            <LegalLinks />
           </div>
         </div>
       </footer>
