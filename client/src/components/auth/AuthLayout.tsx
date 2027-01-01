@@ -10,6 +10,7 @@ import {
 import { Link } from "react-router";
 
 import { Brand } from "@/components/brand/Brand";
+import { LegalLinks } from "@/components/common/LegalLinks";
 
 interface AuthLayoutProps {
   children: ReactNode;
@@ -84,7 +85,7 @@ export function AuthLayout({ children }: AuthLayoutProps) {
 
           {children}
 
-          <div className="mt-7 text-center">
+          <div className="mt-7 flex flex-col items-center gap-4 text-center">
             <Link
               to="/"
               className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
@@ -92,6 +93,7 @@ export function AuthLayout({ children }: AuthLayoutProps) {
               <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               Back to RoleNaviq
             </Link>
+            <LegalLinks className="justify-center" />
           </div>
         </div>
       </section>
