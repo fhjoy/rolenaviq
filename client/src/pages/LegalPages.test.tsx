@@ -9,7 +9,7 @@ describe("RoleNaviq legal pages", () => {
     renderWithProviders(<ImpressumPage />);
 
     expect(screen.getByRole("heading", { name: "Impressum" })).toBeInTheDocument();
-    expect(screen.getByText("Md Faisal Hossain")).toBeInTheDocument();
+    expect(screen.getAllByText("Md Faisal Hossain")).toHaveLength(2);
     expect(screen.getByRole("link", { name: "faisalh.iu@gmail.com" })).toHaveAttribute(
       "href",
       "mailto:faisalh.iu@gmail.com",
@@ -22,8 +22,8 @@ describe("RoleNaviq legal pages", () => {
     renderWithProviders(<DatenschutzPage />);
 
     expect(screen.getByRole("heading", { name: "Datenschutzerklärung" })).toBeInTheDocument();
-    expect(screen.getByText(/Google OpenID Connect/)).toBeInTheDocument();
-    expect(screen.getByText(/HttpOnly/)).toBeInTheDocument();
+    expect(screen.getAllByText(/Google OpenID Connect/)).toHaveLength(2);
+    expect(screen.getAllByText(/HttpOnly/)).toHaveLength(2);
     expect(screen.getByText(/Demo-Arbeitsbereiche laufen nach sieben Tagen ab/)).toBeInTheDocument();
     expect(screen.getByText(/Art\. 77 DSGVO/)).toBeInTheDocument();
     expect(screen.getByText("English version")).toBeInTheDocument();
